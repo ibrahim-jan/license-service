@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<License version="1.0" xmlns="FHKT:LYNX:LICENSE">
+  <LicenseId>4766297d-7be9-4382-a6ca-fc232b1937b8</LicenseId>
+  <Product>LYNX</Product>
+  <Customer>TG</Customer>
+  <IssuedOn>2026-04-24T04:30:37.7211101Z</IssuedOn>
+  <ExpiresOn>2026-12-31T00:00:00</ExpiresOn>
+  <NotifyDays>30</NotifyDays>
+  <GraceDays>30</GraceDays>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><DigestValue>OBzcmjTf3PHV70yl6cQMDGveZIXKOICccEezRc8BHnc=</DigestValue></Reference></SignedInfo><SignatureValue>OS27WcR7hhDT3gxS3noirpLf1zFW2v1hQsvfGlvZB2iHeI+kqpoyg9wLD3OA0ETDJRf+tTMexeR+dJuV/aN1SmXlyPkdA71RMIMmNTryJHpEKtOrAc0YgQ4vobDxxFleJpcdkqztAncHWBdEVFh+fde6Vdxfmk4quFDtWnRN+L6x6cBV+gIyjbuUtUN8cEKEdoul7f8Fe05PUXdvy8hGTcrkXKugfXPBRmuBLIuQEoOyCm6bZBS/zrjAKpF8gb1IdZyRPgoE7Qrrxt2Fo34J5SHTMROPVulW2WKtnL/rbGb0/Fa15xJZhR7jcHESA9ECOiuwZsY5Gxod8vYtWgAZpVSfTUiHLddI8uvz6F7htjyBeVXsywkTk85rEahYp6M1BUgTucYV1vHmvWfR/j1LDL2LW5lP/g9huRWNixN+nnAY6EXL089IqrsDhHRi/GL70CZyCuv49AXdDss8RkgNc029xZEdSPkVMH8TDmjxPtpJIyWEnZXa8wd4Nkw5Y475</SignatureValue></Signature></License>

@@ -5,27 +5,26 @@ using System.Xml;
 
 namespace FHKT.Lynx.License
 {
-    public sealed class LynxLicense 
+    public sealed class LynxLicense
     {
-        private bool _isValid;
-        private bool _isExpired;
-        private int _remainingDays;
-        private int _notifyDays;
-        private int _graceDays;
+        public bool IsValid { get; private set; }
 
-        public bool IsValid() => _isValid;
+        public bool IsExpired { get; private set; }
 
-        public bool IsExpired() => _isExpired;
+        public int RemainingDays { get; private set; }
 
-        public int RemainingDays() => _remainingDays;
+        public int NotifyDays { get; private set; }
 
-        public int NotifyDays() => _notifyDays;
-
-        public int GraceDays() => _graceDays;
+        public int GraceDays { get; private set; }
 
         public LynxLicense(string licenseFile, DateTimeOffset now)
         {
             LoadLicense(licenseFile, now);
+        }
+
+        public LynxLicense(string licenseFile)
+        {
+            LoadLicense(licenseFile, DateTimeOffset.Now);
         }
 
         private void LoadLicense(string licenseFile, DateTimeOffset currentDate)
@@ -43,11 +42,11 @@ namespace FHKT.Lynx.License
             var signatureNode = doc.GetElementsByTagName("Signature", SignedXml.XmlDsigNamespaceUrl)[0] as XmlElement;
 
             if (signatureNode == null)
-                _isValid = false;
+                IsValid = false;
 
             signedXml.LoadXml(signatureNode);
 
-            _isValid = signedXml.CheckSignature(rsa);
+            IsValid = signedXml.CheckSignature(rsa);
 
             var nsmgr = new XmlNamespaceManager(doc.NameTable);
             nsmgr.AddNamespace("LIC", "FHKT:LYNX:LICENSE");
@@ -58,17 +57,14 @@ namespace FHKT.Lynx.License
 
             var remainingTimespan = expiresOn - currentDate;
 
-            var remainingDays = remainingTimespan.Days;
+            RemainingDays = remainingTimespan.Days;
 
-            _remainingDays = remainingDays;
+            if (RemainingDays <= 0)
+                IsExpired = true;
 
-            if (remainingDays <= 0)
-                _isExpired = true;
+            NotifyDays = int.Parse(doc.SelectSingleNode("//LIC:NotifyDays", nsmgr)?.InnerText ?? "0", CultureInfo.InvariantCulture);
 
-            _notifyDays = int.Parse(doc.SelectSingleNode("//LIC:NotifyDays", nsmgr)?.InnerText ?? "0", CultureInfo.InvariantCulture);
-
-            _graceDays = int.Parse(doc.SelectSingleNode("//LIC:GraceDays", nsmgr)?.InnerText ?? "0", CultureInfo.InvariantCulture);
+            GraceDays = int.Parse(doc.SelectSingleNode("//LIC:GraceDays", nsmgr)?.InnerText ?? "0", CultureInfo.InvariantCulture);
         }
-
     }
 }

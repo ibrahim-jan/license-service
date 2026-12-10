@@ -1,6 +1,4 @@
-﻿using System.Reflection;
-
-namespace FHKT.Lynx.License
+﻿namespace FHKT.Lynx.License
 {
     public static class PublicKeyLoader
     {
@@ -11,14 +9,15 @@ namespace FHKT.Lynx.License
             if (_cached != null)
                 return _cached;
 
-            var assembly = Assembly.GetExecutingAssembly();
+            var assembly = typeof(PublicKeyLoader).Assembly;
 
             using var stream = assembly.GetManifestResourceStream("FHKT.public.key");
 
             if (stream == null)
-                throw new Exception("Public key not found");
+                throw new InvalidOperationException("Embedded public key not found.");
 
             using var reader = new StreamReader(stream);
+
             _cached = reader.ReadToEnd();
 
             return _cached;

@@ -10,7 +10,7 @@ namespace LicenseTests
         [SetUp]
         public void Setup()
         {
-            _now = new DateTimeOffset(2026, 05, 15, 0, 0, 0, TimeSpan.Zero);
+            _now = new DateTimeOffset(2026, 12, 10, 0, 0, 0, TimeSpan.Zero);
         }
 
         [Test]

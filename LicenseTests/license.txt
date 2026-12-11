@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <License version="1.0" xmlns="FHKT:LYNX:LICENSE">
-  <LicenseId>14917b25-74e6-4681-bcb3-e044a8153400</LicenseId>
+  <LicenseId>e1caa5ac-643e-4c29-855b-4c287f48079a</LicenseId>
   <Product>LYNX</Product>
-  <Customer>TG</Customer>
-  <IssuedOn>2026-12-10T06:51:39.373597Z</IssuedOn>
-  <ExpiresOn>2027-08-31T00:00:00</ExpiresOn>
+  <Customer>CT</Customer>
+  <IssuedOn>2026-12-11T06:52:34.2528413Z</IssuedOn>
+  <ExpiresOn>2027-12-31T00:00:00</ExpiresOn>
   <NotifyDays>31</NotifyDays>
   <GraceDays>31</GraceDays>
-<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><DigestValue>9OdJhXnMXE7aASfRuYVDP9EDsImw/+qMnMzI79RE80k=</DigestValue></Reference></SignedInfo><SignatureValue>bcWkkSQ8NeCxXSTtWdcPYcyzKY10Vn5/oayxJsYrs9OI/NZ1ach1snGtYmyt48UJuLBZR0Rh2Ubtmuwo16rHWD8POi1ctBZFoBSb/2upfGSp0ZTCKKPcqd/U4xAi/NIn6fexzPRwaKnR2I4Pwz0hp8IVju/1rtDkJDrjcavF8JflN5RHPewE3h5hUaWTeh+LVjuYpkx5S1j+hEI/CXCUAYi2Ze0+nZfeDRIswa7RXxKp3a61Ux/ylUubA8oucIBwkNs+DXYlFQxROgEE/BORozPSGn2QD3ggriZCcjDfN62HpRqA4aIQsbYdN0WJ6BBPze4np0+VNgMDDZMkireR8QlFjk20oGhIY4jUViGahQoopnZOPL2DjbAmnnf5gFvKRsE+ceiH/Y6G2zXzmebABNGAUlzmSGYQDfoJqt2EvSRMl7skxC/wrzMAkANIyLe+5j7aLk1z6mlqbradqqKj3y+vkDjYmqgPKqnpXny0DHANzSMGBmDmkMThhqUEsNyB</SignatureValue></Signature></License>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><DigestValue>kbKMKd9IlB6gvES52h6aHgz68J/W0zBTXcU/1E9g4ko=</DigestValue></Reference></SignedInfo><SignatureValue>U1CDb32PGPhZqD+bgtzWMcJMWCPlt+NhhC64xBu1Wna6upSsx0Hlf3nQbVGRY/NcGzHNQvricpfjE168lJdQJx9rWZtnBFWbZo4ma6nhuC9VQLZLZO7+PR6Bj2mQP+EyhMA53l4tySDojOn13WP4MlgpzAvGXNbFuvRTj/RwikRgSblED4O+rvQu14dbgkKn5IPYcqOGcqB7Jdr7UJFxHWo5dFkv0knbz+jjvPBALZKprqB+TJ8bN6UK8nkrOf9H5tvAQHEmevckV/D2Ei0UNN4+mGRfXX9Z2JAopaVeSrTRp1BvVSF/HmCXL4U0MKjQg9fhpko0VUoLy8DEWJA5BvEeejtIoeugT4SPSgCLEOa8ol5U9pguKNtE4b9c5oWQNCnnOZitkBlMFpMExVIL1j1ulddMKRSQpOtrNdPQmFg2Se3rCgz5XkwXzxRhfkUYoxTFZf4hpAk/r2+e4kEFw7dIpwDZFZMcoQjS5KGU392GjGZ5LkUnMUU0XdZ1q6eo</SignatureValue></Signature></License>
